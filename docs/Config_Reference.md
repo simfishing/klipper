@@ -5162,6 +5162,20 @@ switch_pin:
 #   above parameters.
 ```
 
+### [filament_wait]
+
+Provides FILAMENT_WAIT G-Code command
+
+```
+[filament_wait]
+#timeout: 300
+#   Maximum wait time in seconds.
+#   Default is infinity
+```
+
+See the [command reference](G-Codes.md#filament_wait) for
+more information.
+
 ### [tsl1401cl_filament_width_sensor]
 
 TSLl401CL Based Filament Width Sensor. See the

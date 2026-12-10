@@ -540,6 +540,17 @@ depend on the sensor type defined in the configuration.
 filament sensor on/off. If ENABLE is set to 0, the filament sensor
 will be disabled, if set to 1 it is enabled.
 
+### [filament_wait]
+
+The following command is available when a 
+[filament_wait](Config_Reference.md#filament_wait) config section is enabled.
+
+#### FILAMENT_WAIT
+`FILAMENT_WAIT SENSOR=<sensor_name> [TIMEOUT=<timeout_seconds>]`: 
+Waits until the filament sensor has detected the filament.
+
+`TIMEOUT` if specified overrides the global timeout configuration.
+
 ### [firmware_retraction]
 
 The following standard G-Code commands are available when the
